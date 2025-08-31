@@ -1,0 +1,487 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  /* Fundo com gradiente linear para replicar o design da imagem */
+  background: linear-gradient(to right, #1d6a3a, #0b341f);
+  color: #fff;
+}
+
+/* Fundo verde escuro da navegação */
+.custom-navbar {
+  background-color: transparent;
+}
+
+/* Logo */
+.logo-icon {
+  font-size: 2rem;
+  color: #00d26a;
+}
+.logo-title {
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+.logo-subtitle {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.75rem;
+}
+
+/* Links */
+.navbar-nav .nav-link {
+  color: white;
+  margin: 0 10px;
+}
+.navbar-nav .nav-link:hover {
+  color: #00d26a;
+}
+
+/* Ícones */
+.nav-icon {
+  color: white;
+  font-size: 1.2rem;
+  margin-left: 15px;
+}
+.nav-icon:hover {
+  color: #00d26a;
+}
+
+/* Bolinha de notificação */
+.badge-notification {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 8px;
+  height: 8px;
+  background: red;
+  border-radius: 50%;
+}
+
+/* Estilo para a seção hero */
+.lead {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Estilo para os botões */
+.custom-btn {
+  border-radius: 12px;
+  padding: 12px 30px;
+  font-weight: bold;
+}
+.btn-success {
+  background-color: #00d26a;
+  border-color: #00d26a;
+}
+.btn-success:hover {
+  background-color: #00b057;
+  border-color: #00b057;
+}
+
+/* Estilo para o dropdown de programação */
+.dropdown-menu {
+  background-color: #00391f;
+  border: none;
+  border-radius: 12px;
+}
+.dropdown-item {
+  color: white;
+}
+.dropdown-item:hover {
+  background-color: #006b3b;
+}
+
+/* Estilo para os cards de estatísticas (NOVO) */
+.stat-card {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.stat-card h2 {
+  font-size: 2.5em;
+  margin: 0;
+  font-weight: bold;
+  color: #fff;
+}
+
+.stat-card p {
+  font-size: 1em;
+  margin: 5px 0 0;
+  color: #ccc;
+}
+
+.icon-lg {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+/* Cores específicas para cada ícone (NOVO) */
+.stat-card:nth-child(1) .icon-lg {
+  color: #a0c4ff;
+}
+.stat-card:nth-child(2) .icon-lg {
+  color: #a9a0ff;
+}
+.stat-card:nth-child(3) .icon-lg {
+  color: #ffc3a0;
+}
+.stat-card:nth-child(4) .icon-lg {
+  color: #ff6b6b;
+}
+
+/* Estilo para o Card de Destaque */
+.card-destaque {
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 25px;
+  max-width: 800px;
+  width: 100%;
+}
+.card-destaque h3 {
+  font-weight: bold;
+}
+
+/* Wrapper para o ícone de Destaque */
+.destaque-icon-wrapper {
+  background-color: #00d26a;
+  color: white;
+  border-radius: 15px;
+  padding: 10px;
+  font-size: 1.5rem;
+}
+
+/* Botão com outline */
+.custom-btn-outline {
+  border-radius: 12px;
+  padding: 12px 30px;
+  font-weight: bold;
+  border: 2px solid white;
+}
+.custom-btn-outline:hover {
+  background-color: white;
+  color: #003d1f;
+}
+
+/* Estilo para a legenda de trânsito */
+.dot-traffic {
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 5px;
+}
+
+/* Painel do Mapa e Sidebar */
+.map-panel,
+.sidebar-panel {
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+}
+
+.map-panel {
+  flex: 3;
+}
+
+.sidebar-panel {
+  flex: 1;
+}
+
+/* Placeholder para o mapa */
+.map-placeholder {
+  background-color: #004d28; /* Adiciona a cor de fundo */
+  height: 100%;
+  width: 100%;
+  position: relative;
+  border-radius: 15px; /* Adiciona o border-radius para combinar com o design */
+}
+
+.map-buttons .btn-outline-light {
+  border-color: rgba(255, 255, 255, 0.3);
+  color: white;
+  border-radius: 10px;
+}
+
+.map-buttons .btn-outline-light.active,
+.map-buttons .btn-outline-light:hover {
+  background-color: #00d26a;
+  border-color: #00d26a;
+  color: #fff;
+}
+
+.map-footer {
+  background-color: #003d1f;
+  border-radius: 10px;
+}
+
+/* Estilo para os itens da lista na sidebar */
+.list-group-item {
+  background-color: transparent;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Estilo para o alerta de trânsito fixo */
+.alert-transtio-fixed {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background-color: #dc3545;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.text-white-75 {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.text-white-50 {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+/* --- Seção de Mapa --- */
+.dot-traffic {
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 5px;
+}
+
+.map-panel,
+.sidebar-panel {
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px); /* Para compatibilidade com Safari */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+}
+
+.map-placeholder {
+  background-color: #004d28;
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+
+.map-placeholder img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.alert-map {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.map-buttons .btn-outline-light {
+  border-color: rgba(255, 255, 255, 0.3);
+  color: white;
+  border-radius: 10px;
+}
+
+.map-buttons .btn-outline-light.active,
+.map-buttons .btn-outline-light:hover {
+  background-color: #00d26a;
+  border-color: #00d26a;
+  color: #fff;
+}
+
+.list-group-item {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+  color: white !important;
+  border-radius: 10px !important;
+  margin-bottom: 10px;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+}
+
+.list-group-item .badge {
+  font-size: 0.9em;
+  padding: 8px 12px;
+}
+/* ==================================== */
+/* ESTILOS MODO ESCURO        */
+/* ==================================== */
+
+body.dark-mode {
+  background: #121212; /* Fundo escuro */
+  color: #e0e0e0; /* Cor do texto claro */
+}
+
+/* Fundo da navegação no modo escuro */
+.dark-mode .custom-navbar {
+  background-color: #1f1f1f;
+}
+
+/* Cor dos links e ícones da navegação no modo escuro */
+.dark-mode .nav-link,
+.dark-mode .nav-icon,
+.dark-mode .navbar-brand,
+.dark-mode .logo-title,
+.dark-mode .navbar-toggler-icon {
+  color: #e0e0e0 !important;
+}
+
+/* Fundo dos cartões de estatísticas no modo escuro */
+.dark-mode .stat-card {
+  background-color: #1f1f1f;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Reverte a cor do texto e subtítulos */
+.dark-mode .lead,
+.dark-mode .logo-subtitle {
+  color: #b0b0b0 !important;
+}
+
+/* Estilo dos painéis do mapa e sidebar no modo escuro */
+.dark-mode .map-panel,
+.dark-mode .sidebar-panel {
+  background-color: #1f1f1f;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Fundo do placeholder do mapa no modo escuro */
+.dark-mode .map-placeholder {
+  background-color: #0d0d0d;
+}
+
+/* Fundo dos itens da lista da sidebar no modo escuro */
+.dark-mode .list-group-item {
+  background-color: #1f1f1f !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Fundo e cor do dropdown no modo escuro */
+.dark-mode .dropdown-menu {
+  background-color: #1f1f1f;
+}
+.dark-mode .dropdown-item {
+  color: #e0e0e0;
+}
+.dark-mode .dropdown-item:hover {
+  background-color: #2e2e2e;
+}
+
+/* Cores específicas dos ícones nos cartões de estatísticas no modo escuro */
+.dark-mode .stat-card:nth-child(1) .icon-lg {
+  color: #4da6ff;
+}
+.dark-mode .stat-card:nth-child(2) .icon-lg {
+  color: #6a6aff;
+}
+.dark-mode .stat-card:nth-child(3) .icon-lg {
+  color: #ff9d4d;
+}
+.dark-mode .stat-card:nth-child(4) .icon-lg {
+  color: #ff3333;
+}
+/* ==================================== */
+/* ESTILOS MODO ESCURO COM TRANSIÇÃO    */
+/* ==================================== */
+
+/* Adiciona transição suave para as mudanças de cor */
+body,
+.stat-card,
+.map-panel,
+.sidebar-panel,
+.list-group-item,
+.dropdown-menu,
+.dropdown-item {
+  transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+body.dark-mode {
+  background: #121212; /* Fundo escuro */
+  color: #e0e0e0; /* Cor do texto claro */
+}
+
+/* Fundo da navegação no modo escuro */
+.dark-mode .custom-navbar {
+  background-color: #1f1f1f;
+}
+
+/* Cor dos links e ícones da navegação no modo escuro */
+.dark-mode .nav-link,
+.dark-mode .nav-icon,
+.dark-mode .navbar-brand,
+.dark-mode .logo-title,
+.dark-mode .navbar-toggler-icon {
+  color: #e0e0e0 !important;
+}
+
+/* Fundo dos cartões de estatísticas no modo escuro */
+.dark-mode .stat-card {
+  background-color: #1f1f1f;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Reverte a cor do texto e subtítulos */
+.dark-mode .lead,
+.dark-mode .logo-subtitle {
+  color: #b0b0b0 !important;
+}
+
+/* Estilo dos painéis do mapa e sidebar no modo escuro */
+.dark-mode .map-panel,
+.dark-mode .sidebar-panel {
+  background-color: #1f1f1f;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Fundo do placeholder do mapa no modo escuro */
+.dark-mode .map-placeholder {
+  background-color: #0d0d0d;
+}
+
+/* Fundo dos itens da lista da sidebar no modo escuro */
+.dark-mode .list-group-item {
+  background-color: #1f1f1f !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Fundo e cor do dropdown no modo escuro */
+.dark-mode .dropdown-menu {
+  background-color: #1f1f1f;
+}
+.dark-mode .dropdown-item {
+  color: #e0e0e0;
+}
+.dark-mode .dropdown-item:hover {
+  background-color: #2e2e2e;
+}
+
+/* Cores específicas dos ícones nos cartões de estatísticas no modo escuro */
+.dark-mode .stat-card:nth-child(1) .icon-lg {
+  color: #4da6ff;
+}
+.dark-mode .stat-card:nth-child(2) .icon-lg {
+  color: #6a6aff;
+}
+.dark-mode .stat-card:nth-child(3) .icon-lg {
+  color: #ff9d4d;
+}
+.dark-mode .stat-card:nth-child(4) .icon-lg {
+  color: #ff3333;
+}

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>COP30 - Belém 2025</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg custom-navbar">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <i class="bi bi-globe2 logo-icon"></i>
+          <div class="ms-2">
+            <span class="logo-title">GreenWay</span><br />
+            <small class="logo-subtitle">BELÉM • 2025</small>
+          </div>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuNavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-center"
+          id="menuNavbar"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Agenda</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Eventos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="d-flex align-items-center">
+          <a href="#" class="nav-icon"><i class="bi bi-search"></i></a>
+          <a href="#" class="nav-icon position-relative">
+            <i class="bi bi-bell"></i>
+            <span class="badge-notification"></span>
+          </a>
+          <a href="#" class="nav-icon position-relative">
+            <i class="bi bi-exclamation-triangle"></i>
+            <span class="badge-notification"></span>
+          </a>
+          <a href="#" class="nav-icon" id="dark-mode-toggle"
+            ><i class="bi bi-brightness-high"></i
+          ></a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="text-center pt-5">
+      <h1 class="display-3 fw-bold my-4">COP30 Belém</h1>
+      <p class="lead mb-4 px-4 mx-auto" style="max-width: 700px">
+        Explore, participe e encontre o melhor caminho para os eventos que
+        moldarão o futuro do nosso planeta
+      </p>
+      <div class="d-flex justify-content-center gap-3">
+        <button class="btn btn-success custom-btn">
+          <i class="bi bi-geo-alt-fill me-2"></i> Ver Localizações
+        </button>
+        <div class="dropdown">
+          <button
+            class="btn btn-secondary dropdown-toggle custom-btn"
+            type="button"
+            data-bs-toggle="dropdown"
+          >
+            Programação Completa
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Agenda</a></li>
+            <li><a class="dropdown-item" href="#">Eventos por dia</a></li>
+            <li><a class="dropdown-item" href="#">Palestras</a></li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <section class="container mt-5">
+      <div class="row text-center justify-content-center g-4">
+        <div class="col-12 col-sm-6 col-md-3">
+          <div class="stat-card p-4">
+            <i class="bi bi-globe2 icon-lg"></i>
+            <h2 class="display-5 fw-bold mt-3 mb-1">195</h2>
+            <p class="lead mb-0">Países Participantes</p>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-3">
+          <div class="stat-card p-4">
+            <i class="bi bi-people-fill icon-lg"></i>
+            <h2 class="display-5 fw-bold mt-3 mb-1">25K+</h2>
+            <p class="lead mb-0">Participantes</p>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-3">
+          <div class="stat-card p-4">
+            <i class="bi bi-calendar-check-fill icon-lg"></i>
+            <h2 class="display-5 fw-bold mt-3 mb-1">120+</h2>
+            <p class="lead mb-0">Eventos Programados</p>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-3">
+          <div class="stat-card p-4">
+            <i class="bi bi-alarm-fill icon-lg"></i>
+            <h2 class="display-5 fw-bold mt-3 mb-1">15</h2>
+            <p class="lead mb-0">Dias de Conferência</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container-fluid py-5 mt-5">
+      <h2 class="text-white text-center fw-bold">Localizações dos Eventos</h2>
+      <p class="text-center text-white-50">
+        Confira as informações de tráfego em tempo real
+      </p>
+
+      <div
+        class="d-flex justify-content-center align-items-center gap-3 mb-4 mt-3"
+      >
+        <span class="d-flex align-items-center">
+          <span class="dot-traffic" style="background-color: #00d26a"></span>
+          Fluxo Normal
+        </span>
+        <span class="d-flex align-items-center">
+          <span class="dot-traffic" style="background-color: #e5c300"></span>
+          Trânsito Moderado
+        </span>
+        <span class="d-flex align-items-center">
+          <span class="dot-traffic" style="background-color: #e62e2e"></span>
+          Congestionamento
+        </span>
+      </div>
+
+      <div class="row g-4 justify-content-center px-4">
+        <div class="col-12 col-lg-8">
+          <div
+            class="map-panel p-4 d-flex flex-column"
+            style="height: 600px; position: relative"
+          >
+            <div class="alert-map bg-danger text-white rounded-4 p-2 px-3">
+              <i class="bi bi-exclamation-triangle me-2"></i>
+              Congestionamento detectado em 2 locais
+            </div>
+            <div class="map-placeholder flex-grow-1"></div>
+            <div class="map-buttons d-flex gap-2 mt-3 justify-content-center">
+              <button class="btn btn-outline-light btn-sm rounded-pill active">
+                Mapa
+              </button>
+              <button class="btn btn-outline-light btn-sm rounded-pill">
+                Satélite
+              </button>
+              <button class="btn btn-outline-light btn-sm rounded-pill">
+                Trânsito
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-4">
+          <div class="sidebar-panel p-4 d-flex flex-column">
+            <h5
+              class="fw-bold mb-3 d-flex align-items-center justify-content-center"
+            >
+              <i class="bi bi-exclamation-triangle-fill me-2 text-danger"></i>
+              Trânsito
+            </h5>
+
+            <div class="list-group list-group-flush flex-grow-1">
+              <div
+                class="list-group-item d-flex justify-content-between align-items-center mb-2"
+              >
+                <div>
+                  <h6 class="fw-bold mb-1">Hangar Centro de Convenções</h6>
+                  <span class="text-white-50 small"
+                    >Trânsito com fluxo moderado</span
+                  >
+                </div>
+                <span class="badge rounded-pill bg-warning text-dark"
+                  >8-12 min</span
+                >
+              </div>
+
+              <div
+                class="list-group-item d-flex justify-content-between align-items-center mb-2"
+              >
+                <div>
+                  <h6 class="fw-bold mb-1">Auditório Principal</h6>
+                  <span class="text-white-50 small"
+                    >Trânsito com fluxo normal</span
+                  >
+                </div>
+                <span class="badge rounded-pill bg-success">2-5 min</span>
+              </div>
+
+              <div
+                class="list-group-item d-flex justify-content-between align-items-center mb-2"
+              >
+                <div>
+                  <h6 class="fw-bold mb-1">Centro de Inovação</h6>
+                  <span class="text-white-50 small"
+                    >Trânsito com fluxo moderado</span
+                  >
+                </div>
+                <span class="badge rounded-pill bg-warning text-dark"
+                  >5-8 min</span
+                >
+              </div>
+
+              <div
+                class="list-group-item d-flex justify-content-between align-items-center"
+              >
+                <div>
+                  <h6 class="fw-bold mb-1">Sala Amazônia</h6>
+                  <span class="text-white-50 small"
+                    >Trânsito com fluxo normal</span
+                  >
+                </div>
+                <span class="badge rounded-pill bg-success">3-6 min</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
